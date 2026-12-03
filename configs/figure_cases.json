@@ -1,0 +1,102 @@
+{
+  "cub": {
+    "contributions": [
+      {
+        "image_id": 766,
+        "true_class_id": 13,
+        "true_class": "Indigo Bunting",
+        "split": "seen_test"
+      },
+      {
+        "image_id": 10697,
+        "true_class_id": 181,
+        "true_class": "Yellow Warbler",
+        "split": "unseen_test"
+      }
+    ],
+    "class_profile": {
+      "class_id": 181,
+      "class_name": "Yellow Warbler",
+      "split": "unseen_test",
+      "image_ids": [
+        10668,
+        10678,
+        10714,
+        10662,
+        10669,
+        10695,
+        10699,
+        10672,
+        10688
+      ]
+    },
+    "region_image_ids": [
+      761,
+      772
+    ]
+  },
+  "imagenet100": {
+    "contributions": [
+      {
+        "image_id": 131222,
+        "true_class_id": 24,
+        "true_class": "goldfish",
+        "split": "seen_test"
+      },
+      {
+        "image_id": 134012,
+        "true_class_id": 80,
+        "true_class": "redshank",
+        "split": "seen_test"
+      }
+    ],
+    "class_profile": {
+      "class_id": 33,
+      "class_name": "lorikeet",
+      "split": "seen_test",
+      "image_ids": [
+        131657,
+        131690,
+        131659,
+        131669,
+        131670,
+        131694,
+        131677,
+        131689,
+        131658
+      ]
+    }
+  },
+  "cifar100": {
+    "contributions": [
+      {
+        "image_id": 58596,
+        "true_class_id": 70,
+        "true_class": "rose",
+        "split": "seen_test"
+      },
+      {
+        "image_id": 50978,
+        "true_class_id": 90,
+        "true_class": "train",
+        "split": "unseen_test"
+      }
+    ],
+    "class_profile": {
+      "class_id": 22,
+      "class_name": "clock",
+      "split": "unseen_test",
+      "image_ids": [
+        55365,
+        52126,
+        56166,
+        56891,
+        56982,
+        59173,
+        59595,
+        59559,
+        56483
+      ]
+    }
+  }
+}

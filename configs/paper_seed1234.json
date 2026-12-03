@@ -1,0 +1,34 @@
+{
+  "seed": 1234,
+  "alpha": 1,
+  "epochs": 10000,
+  "lr": 0.01,
+  "batch_size": 1000000,
+  "backbone": "RN50",
+  "datasets": {
+    "cub": {
+      "name": "CUB-200-2011",
+      "lambda": 5.0,
+      "beta": 0.001,
+      "concepts": 5077,
+      "classes": 200,
+      "train_images": 4795
+    },
+    "imagenet100": {
+      "name": "ImageNet-100",
+      "lambda": 1.0,
+      "beta": 0.0001,
+      "concepts": 4751,
+      "classes": 100,
+      "train_images": 104000
+    },
+    "cifar100": {
+      "name": "CIFAR-100",
+      "lambda": 1.0,
+      "beta": 0.0001,
+      "concepts": 5277,
+      "classes": 100,
+      "train_images": 40000
+    }
+  }
+}

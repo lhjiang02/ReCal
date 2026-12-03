@@ -1,0 +1,155 @@
+﻿accepted,concept,attribute_id,attribute_name,note
+yes,a hooked bill,3,has_bill_shape::hooked,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,"a large, hooked bill",3,has_bill_shape::hooked,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,hooked beak,3,has_bill_shape::hooked,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,"a large, cone-shaped bill",8,has_bill_shape::cone,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,A blue sheen on the wings,10,has_wing_color::blue,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,blue wings,10,has_wing_color::blue,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a brown back and wings,11,has_wing_color::brown,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,yellowish-brown wings,11,has_wing_color::brown,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a rufous back and wings,14,has_wing_color::rufous,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,gray wings,15,has_wing_color::grey,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,gray wings and back,15,has_wing_color::grey,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,greenish-yellow back and wings,16,has_wing_color::yellow,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,yellow bar on wing,16,has_wing_color::yellow,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,yellow tips on the wings,16,has_wing_color::yellow,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+yes,yellow wings,16,has_wing_color::yellow,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,green wings,18,has_wing_color::green,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,Glossy black wings,21,has_wing_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a black back and wings,21,has_wing_color::black,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a black wings and tail,21,has_wing_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,black spots on the wings,21,has_wing_color::black,Excluded: local marking/pattern does not equal whole-part color.
+no,black streaks on the wings,21,has_wing_color::black,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,"long, black wings",21,has_wing_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a white bar on the wing,22,has_wing_color::white,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,a white stripe on the wings,22,has_wing_color::white,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,brownish wings with white bars,22,has_wing_color::white,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,streaks of white on its wings,22,has_wing_color::white,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,two white bars on wings,22,has_wing_color::white,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,white markings on the wings,22,has_wing_color::white,Excluded: local marking/pattern does not equal whole-part color.
+no,white stripes on the wings,22,has_wing_color::white,Excluded: local marking/pattern does not equal whole-part color.
+yes,blue upperparts,25,has_upperparts_color::blue,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,brown upperparts,26,has_upperparts_color::brown,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,pale brown upperparts,26,has_upperparts_color::brown,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,gray upperparts,30,has_upperparts_color::grey,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,olive upperparts,32,has_upperparts_color::olive,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a black head and upperparts,36,has_upperparts_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a white face and underparts,52,has_underparts_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,grayish-white underparts,52,has_underparts_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,white underparts,52,has_underparts_color::white,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,white underparts with streaks,52,has_underparts_color::white,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,a brown back and wings,60,has_back_color::brown,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a brown streak down its back,60,has_back_color::brown,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,a dark brown back,60,has_back_color::brown,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a reddish-brown back,60,has_back_color::brown,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a rusty-brown back,60,has_back_color::brown,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,dark brown stripes on the back,60,has_back_color::brown,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,a rufous back and wings,63,has_back_color::rufous,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a greenish-gray back,64,has_back_color::grey,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,a grey back,64,has_back_color::grey,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,gray wings and back,64,has_back_color::grey,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a greenish-yellow back,65,has_back_color::yellow,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,greenish-yellow back and wings,65,has_back_color::yellow,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a black V on the back,70,has_back_color::black,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+yes,a black back,70,has_back_color::black,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a black back and tail,70,has_back_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a black back and wings,70,has_back_color::black,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a black cap and back,70,has_back_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a black hood and back,70,has_back_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a black patch on the back,70,has_back_color::black,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+yes,black back,70,has_back_color::black,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,"black head, neck, and back",70,has_back_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"a small, forked tail",74,has_tail_shape::forked_tail,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,"a short, pointed tail",78,has_tail_shape::pointed_tail,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"a small, pointed tail",78,has_tail_shape::pointed_tail,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,pointed barbs on the tail,78,has_tail_shape::pointed_tail,Excluded: Local barbs do not define overall tail shape.
+no,a reddish-brown breast,107,has_breast_color::brown,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a rusty-brown breast band,107,has_breast_color::brown,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+yes,a gray breast,111,has_breast_color::grey,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a yellow throat and breast,112,has_breast_color::yellow,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a bright orange breast,116,has_breast_color::orange,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,a black breast,117,has_breast_color::black,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a black streak on the breast,117,has_breast_color::black,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+yes,a white breast,118,has_breast_color::white,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,a white throat and breast,118,has_breast_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,a red breast,119,has_breast_color::red,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,a rusty-red throat and breast,119,has_breast_color::red,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a yellow head and throat,127,has_throat_color::yellow,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a yellow throat and breast,127,has_throat_color::yellow,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,orange throat,131,has_throat_color::orange,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,a black throat,132,has_throat_color::black,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a black throat and upper chest,132,has_throat_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a white chin and throat,133,has_throat_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,a white throat,133,has_throat_color::white,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,a white throat and belly,133,has_throat_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,a white throat and breast,133,has_throat_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,white throat and belly,133,has_throat_color::white,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,a red throat,134,has_throat_color::red,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a red throat pouch,134,has_throat_color::red,Excluded: throat-pouch color is not equivalent to whole throat-plumage color.
+no,a rusty-red throat and breast,134,has_throat_color::red,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,blue eyes,136,has_eye_color::blue,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+yes,a yellow eye,141,has_eye_color::yellow,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,yellow eyes,141,has_eye_color::yellow,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+yes,orange eyes,145,has_eye_color::orange,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a black band across its eyes,146,has_eye_color::black,Excluded: eye ring/stripe/mask or above-eye plumage is not eye color.
+no,a black eye-stripe,146,has_eye_color::black,Excluded: eye ring/stripe/mask or above-eye plumage is not eye color.
+no,a black mask over its eyes,146,has_eye_color::black,Excluded: eye ring/stripe/mask or above-eye plumage is not eye color.
+yes,black eyes,146,has_eye_color::black,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a white eye-ring,147,has_eye_color::white,Excluded: eye ring/stripe/mask or above-eye plumage is not eye color.
+no,a white line above the eye,147,has_eye_color::white,Excluded: Above-eye marking is not eye color.
+no,a white stripe above the eye,147,has_eye_color::white,Excluded: eye ring/stripe/mask or above-eye plumage is not eye color.
+no,white stripes above the eyes,147,has_eye_color::white,Excluded: eye ring/stripe/mask or above-eye plumage is not eye color.
+yes,A red eye,148,has_eye_color::red,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a red ring around the eye,148,has_eye_color::red,Excluded: eye ring/stripe/mask or above-eye plumage is not eye color.
+yes,red eyes,148,has_eye_color::red,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,white fur under the tail,180,has_under_tail_color::white,Excluded: Fur is not bird plumage.
+no,a black band across the belly,209,has_belly_color::black,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+no,a black belly patch,209,has_belly_color::black,Excluded: local marking/pattern does not equal whole-part color.
+yes,a white belly,210,has_belly_color::white,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,a white chest and belly,210,has_belly_color::white,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a white or cream-colored belly,210,has_belly_color::white,Excluded: disjunctive color is not equivalent to one attribute.
+no,a white throat and belly,210,has_belly_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,white belly and rump,210,has_belly_color::white,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,white belly and undertail,210,has_belly_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,white throat and belly,210,has_belly_color::white,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,a red belly,211,has_belly_color::red,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,"a long, pointed wings",214,has_wing_shape::pointed-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,pointed wings,214,has_wing_shape::pointed-wings,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,"long, tapered wings",216,has_wing_shape::tapered-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"a long, pointed wings",217,has_wing_shape::long-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, black wings",217,has_wing_shape::long-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, blue-gray wings",217,has_wing_shape::long-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, powerful wings",217,has_wing_shape::long-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, tapered wings",217,has_wing_shape::long-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,relatively long wings and tail,217,has_wing_shape::long-wings,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,grey legs and feet,269,has_leg_color::grey,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, greenish-yellow legs",270,has_leg_color::yellow,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,pale pink legs,273,has_leg_color::pink,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, orange legs",274,has_leg_color::orange,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,orange bill and legs,274,has_leg_color::orange,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,orange legs,274,has_leg_color::orange,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,beak and legs are black,275,has_leg_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,black legs,275,has_leg_color::black,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,black stripes on the legs,275,has_leg_color::black,Excluded: local marking/pattern does not equal whole-part color.
+no,"short, black legs",275,has_leg_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, white legs",276,has_leg_color::white,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, red legs",277,has_leg_color::red,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,red legs,277,has_leg_color::red,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,"a small, brown bill",280,has_bill_color::brown,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,a yellow beak,285,has_bill_color::yellow,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,yellow bill,285,has_bill_color::yellow,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,a pink bill,288,has_bill_color::pink,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,"a large, orange bill",289,has_bill_color::orange,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"long, orange beak",289,has_bill_color::orange,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,orange bill and legs,289,has_bill_color::orange,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+yes,a black beak,290,has_bill_color::black,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a black ring around the bill,290,has_bill_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,"a short, black bill",290,has_bill_color::black,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,"a thin, black bill",290,has_bill_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+no,beak and legs are black,290,has_bill_color::black,"Excluded from strict evaluation: multiple parts, mixed/shade-qualified color, sheen/gloss, size/length, or another additional trait; one attribute label does not establish the full phrase."
+yes,a white bill,291,has_bill_color::white,"Accepted: direct single-part, single-attribute phrase; evaluate only this restricted mapped subset."
+no,"a long, red bill",292,has_bill_color::red,Excluded from strict primary evaluation: extra size/length/brightness/shade or multiple body parts; one annotation does not establish the whole phrase.
+no,a red spot on the beak,292,has_bill_color::red,Excluded from strict evaluation: local marking or pattern is not the whole-part color.
+yes,a gray crown,299,has_crown_color::grey,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+yes,a yellow crown,300,has_crown_color::yellow,"Reviewed before new test metrics: direct single-part, single-attribute phrase. Standard beak/bill, gray/grey, singular/plural aliases allowed; no extra visual trait required."
+no,a crown of green leaves,302,has_crown_color::green,Excluded: Plant crown is not bird crown.
